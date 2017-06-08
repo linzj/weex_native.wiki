@@ -1,5 +1,5 @@
 Welcome to the weex_native wiki!
-```
+```bash
 #!/bin/sh
 if [ $# -ne 1 ]; then
     echo "need to pass argument, v8 or jsc" 1>&2
