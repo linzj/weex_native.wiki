@@ -1,5 +1,5 @@
 Welcome to the weex_native wiki!
-`
+```
 #!/bin/sh
 if [ $# -ne 1 ]; then
     echo "need to pass argument, v8 or jsc" 1>&2
@@ -39,4 +39,4 @@ cp ../lib*.so android/sdk/libs/armeabi/
 cd android/playground
 ./gradlew build -x lint -x test -x license -x testDebugUnitTest -x testReleaseUnitTest -x lintVitalRelease && adb install -r ./app/build/outputs/apk/playground.apk
 
-`
+```
